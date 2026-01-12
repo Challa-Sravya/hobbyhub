@@ -1,0 +1,25 @@
+# HobbyHub Backend
+
+Backend service for HobbyHub – an event creation and management platform.
+
+## Features
+- Google OAuth 2.0 authentication (Passport.js)
+- Session-based authentication
+- Protected API routes
+- Event creation and listing
+- MongoDB Atlas integration
+
+## Tech Stack
+- Node.js
+- Express.js
+- MongoDB + Mongoose
+- Passport.js (Google OAuth)
+- Express Session
+- CORS
+
+## Setup
+
+```bash
+git clone https://github.com/your-username/hobbyhub-backend.git
+cd hobbyhub-backend
+npm install

@@ -2,12 +2,14 @@ const mongoose = require("mongoose");
 
 const eventSchema = new mongoose.Schema(
     {
-        title: String,
-        hobby: String,
-        date: Date,
-        location: String,
-        description: String,
-        contactInfo: String,
+        title: { type: String, required: true, trim: true },
+        description: { type: String, trim: true },
+        date: { type: Date, required: true },
+        createdBy: {
+            type: mongoose.Schema.Types.ObjectId,
+            ref: "User",
+            required: true,
+        },
     },
     { timestamps: true }
 );
